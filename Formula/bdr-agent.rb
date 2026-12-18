@@ -6,7 +6,7 @@ class BdrAgent < Formula
   # (brew install juansoler/bdr/bdr-agent).
   desc "Agente de copias de seguridad y restauración de BDR Self-Hosted"
   homepage "https://github.com/juansoler/bdr"
-  version "0.29.0"
+  version "0.29.1"
   license "Apache-2.0"
 
   livecheck do
@@ -19,25 +19,25 @@ class BdrAgent < Formula
   # descarga el activo con su nombre y `install` lo renombra a bdr-agent.
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/juansoler/bdr/releases/download/v0.29.0/bdr-agent-darwin-amd64"
-      sha256 "e751370e386c92542351bf333905b2ac6eee3597f80811951fca92e186f3150f"
+      url "https://github.com/juansoler/bdr/releases/download/v0.29.1/bdr-agent-darwin-amd64"
+      sha256 "1947d57ae8c776ba1a32b288c787920c1ec7f99481f9419a1334e09d076b7a48"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/juansoler/bdr/releases/download/v0.29.0/bdr-agent-darwin-arm64"
-      sha256 "c58f146e432a8b87aa043da0978ad1d2e791f16d76b0d4edb410bbbce4b3064d"
+      url "https://github.com/juansoler/bdr/releases/download/v0.29.1/bdr-agent-darwin-arm64"
+      sha256 "449c397a395279eeae6d620192c73f473659993ab317f485352b65bea02497b7"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/juansoler/bdr/releases/download/v0.29.0/bdr-agent-linux-amd64"
-      sha256 "8d1325e433d78fe80253ec48d8b0c464171a5805b2068dc2279f3716a83d4256"
+      url "https://github.com/juansoler/bdr/releases/download/v0.29.1/bdr-agent-linux-amd64"
+      sha256 "e61664aeb00da5d9076277975a2d7b98d7e92ecd6c8c406f68e5fa28a065bb77"
     elsif Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/juansoler/bdr/releases/download/v0.29.0/bdr-agent-linux-arm64"
-      sha256 "79a928ab8576b18c1704d00361804a0db10cc7fb3b0fadf570695aa327c8e4e8"
+      url "https://github.com/juansoler/bdr/releases/download/v0.29.1/bdr-agent-linux-arm64"
+      sha256 "1a0a45429a3bd93279aa239a7c21022c4df27d9c0c8217512460718b24cd45b4"
     elsif Hardware::CPU.arm?
-      url "https://github.com/juansoler/bdr/releases/download/v0.29.0/bdr-agent-linux-arm"
-      sha256 "f541b16c7b03fb18c7f740bfc93ed714f43a3a106c282d856aa91017cd8f2112"
+      url "https://github.com/juansoler/bdr/releases/download/v0.29.1/bdr-agent-linux-arm"
+      sha256 "a17b89f31d3c9f22f777a25580d702489f161545cde74bba94981ffbdce37263"
     end
   end
 

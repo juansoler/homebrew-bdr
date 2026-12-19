@@ -5,7 +5,7 @@ class Bdrctl < Formula
   # github.com/juansoler/homebrew-bdr (brew install juansoler/bdr/bdrctl).
   desc "CLI de operación del plano de control de BDR Self-Hosted"
   homepage "https://github.com/juansoler/bdr"
-  version "0.32.0"
+  version "0.33.0"
   license "Apache-2.0"
 
   livecheck do
@@ -16,25 +16,25 @@ class Bdrctl < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/juansoler/bdr/releases/download/v0.32.0/bdrctl-darwin-amd64"
-      sha256 "dd31d6eed129a151652554a799ba8dd2355e0f6f868e39d68890a031dbaa702a"
+      url "https://github.com/juansoler/bdr/releases/download/v0.33.0/bdrctl-darwin-amd64"
+      sha256 "74047dbdae2151dd35883299cb239d3d0b967cb728d8b5c38a2802a28281ad1e"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/juansoler/bdr/releases/download/v0.32.0/bdrctl-darwin-arm64"
-      sha256 "af924234f45c46072543d4bee17d669d3695cad597e970884ad25dc5599b2c1e"
+      url "https://github.com/juansoler/bdr/releases/download/v0.33.0/bdrctl-darwin-arm64"
+      sha256 "1729f69afc78743c58f7a7828850d3c6b5b61a66f0f4c27bf6e777eed08ab584"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/juansoler/bdr/releases/download/v0.32.0/bdrctl-linux-amd64"
-      sha256 "44d5d53a03f34027f3d9d3c1756e4f97099cb8ea43f3f42cdb3a3d9eba576878"
+      url "https://github.com/juansoler/bdr/releases/download/v0.33.0/bdrctl-linux-amd64"
+      sha256 "81c9225f4d9d0659922b5f58530b3100b38d733a94e6ce35284ad03e6c01f494"
     elsif Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/juansoler/bdr/releases/download/v0.32.0/bdrctl-linux-arm64"
-      sha256 "f3c3d534af1d2c5e7a23cf7a363dead0b6e798937761d81227c7d727f4a29686"
+      url "https://github.com/juansoler/bdr/releases/download/v0.33.0/bdrctl-linux-arm64"
+      sha256 "a64ca72fdf44c2f2f3cca194749b6fc5aee19af4008c3cd3533e3d54fce94572"
     elsif Hardware::CPU.arm?
-      url "https://github.com/juansoler/bdr/releases/download/v0.32.0/bdrctl-linux-arm"
-      sha256 "5a905fbb4d36eb2df5638ab8de79be13514aa4cca579d88dfefc84297e635641"
+      url "https://github.com/juansoler/bdr/releases/download/v0.33.0/bdrctl-linux-arm"
+      sha256 "c7cf69052d38e662ad61e833b47bb227318285fcc3d10b8673ba64521fa06c1d"
     end
   end
 
